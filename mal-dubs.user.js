@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         MAL (MyAnimeList) Dubs
-// @version      1.2.2
+// @version      1.2.3
 // @description  Labels English dubbed titles on MyAnimeList.net and adds dub only filtering
 // @namespace    https://github.com/MAL-Dubs
 // @copyright    © 2019-2025 MAL-Dubs; Icons and glyphs within this project are TM MAL-Dubs
@@ -15,7 +15,7 @@
 // @grant        GM_xmlhttpRequest
 // @grant        GM_addStyle
 // @grant        GM_getResourceText
-// @connect      githubusercontent.com
+// @connect      raw.githubusercontent.com
 // @connect      github.com
 // @run-at       document-end
 // @noframes
